@@ -1,0 +1,22 @@
+# Local credentials and environment
+.env
+.env.*
+!.env.example
+
+# Local database and generated runtime files
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+__pycache__/
+*.py[cod]
+*.log
+
+# Local virtual environments and editor state
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Academic deliverables and task-local build/QA files
+outputs/
+work/
