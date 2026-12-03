@@ -13,9 +13,9 @@ $env:DEMO_DRIVER_PASSWORD = Read-Host "Clave local para conductor"
 python server.py
 ```
 
-Abre `http://127.0.0.1:8000`. Los correos locales son `admin@demo.local` y `conductor@demo.local`; las claves son las que se ingresaron en PowerShell. La primera ejecución crea una base nueva en `data/transport.db`. La aplicación no carga archivos `.env` automáticamente. Si necesitas mantener las sesiones al reiniciar el servidor, configura `APP_SECRET` con un secreto aleatorio propio; si no, la clave de sesión se genera nuevamente en cada ejecución.
+Direccion local: `http://127.0.0.1:8000`. Los correos locales son `admin@demo.local` y `conductor@demo.local`; las claves son las que se ingresaron en PowerShell. La primera ejecución crea una base nueva en `data/transport.db`. La aplicación no carga archivos `.env` automáticamente. Se necesita mantener las sesiones al reiniciar el servidor, configurar `APP_SECRET` con un secreto aleatorio propio; si no, la clave de sesión se genera nuevamente en cada ejecución.
 
-La base de datos local y los archivos de entorno están excluidos de Git. No reutilices datos o claves de demostración en un servidor público. El prototipo escucha en `localhost` y no incluye TLS, despliegue compartido, monitoreo ni recuperación de cuenta.
+La base de datos local y los archivos de entorno están excluidos de Git. El prototipo escucha en `localhost` y no incluye TLS, despliegue compartido, monitoreo ni recuperación de cuenta.
 
 ## Funciones
 
